@@ -1,0 +1,10 @@
+streamlit
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+pandas
+numpy
+pypdf
+rank-bm25

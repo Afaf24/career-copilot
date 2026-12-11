@@ -1,0 +1,454 @@
+{
+ "strict": {
+  "q01": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "The employment of data scientists is projected to experience rapid growth over the decade from 2025 to 2035 [1][2][3][4].\n\n* The projected percentage change in employment for data scientists from 2025 to 2035 is 35 percent [1][2][3][4].\n* This growth rate is considered much faster than the average for all occupations [1][2][4].\n* The numeric employment change is projected to be 95,400 [3][4].\n* Total employment is projected to increase from 275,600 in 2025 to 371,000 in 2035 [3].",
+   "seconds": 1.6
+  },
+  "q02": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Data scientists typically need at least a bachelor's degree, though some positions may require or prefer advanced degrees [1].\n\n* Data scientists typically need a bachelor's degree in fields such as mathematics, statistics, computer science, business, or engineering [1].\n* Some employers require or prefer candidates to have a master’s or a doctoral degree [1][2].\n* High school students can prepare by taking classes like linear algebra, calculus, and probability and statistics [1].\n* College-level studies should include computer science, data-oriented programming languages, and software for databases and statistics [3].",
+   "seconds": 2.7
+  },
+  "q03": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Information security analysts use specific software programs to safeguard an organization's computer networks and sensitive data [2].\n\n* Install software such as firewalls to protect computer networks [2].\n* Use and maintain software like firewalls to protect sensitive information [2].\n* Utilize data encryption programs to protect sensitive information [2].",
+   "seconds": 2.8
+  },
+  "q04": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "State-level occupational employment projections can be accessed through specific labor market and state websites [1][2].\n\n* All state projections data are available at projectionscentral.org, where employment growth can be compared among states or within a single state [1][2].\n* Projections are developed for all states by Labor Market Information (LMI) or individual state Employment Projections offices [1][2].\n* States may also produce projections for specific areas, with links provided to each state's website to retrieve the data [2].",
+   "seconds": 1.7
+  },
+  "q05": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Systems software developers create operating systems and user interfaces that keep computers and consumer electronics functioning [1].\n\n* Systems software developers create operating systems for the public or specifically for an organization [1].\n* They build operating systems that control most consumer electronics in use today, including those found in cell phones and cars [1].\n* They often build the interface that allows users to interact with the computer [1].",
+   "seconds": 1.6
+  },
+  "q06": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "In 2025, 11% of software developers were employed in the finance and insurance industry [2].\n\n* Software developers held approximately 1.7 million jobs in total in 2025 [2].\n* Computer systems design and related services was the largest employer at 29% [2].\n* Software publishers employed 10% of software developers [2].\n* Manufacturing accounted for 8% of software developer employment [2].\n* Management of companies and enterprises accounted for 6% of the total [2].",
+   "seconds": 17.5
+  },
+  "q07": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Web developers and digital designers may use several programming languages to write code and build websites [1][2][3].\n\n* HTML [1][2][3]\n* XML [1][2]\n* JavaScript [3][4]\n* SQL [4]",
+   "seconds": 2.0
+  },
+  "q08": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "The projected employment growth rate for web developers and digital designers from 2025 to 2035 is 5 percent [1][2][3][4].\n\n* Overall employment for web developers and digital designers is expected to grow by 5 percent from 2025 to 2035, which is faster than the average for all occupations [1][2][3][4].\n* Total employment is projected to increase from 220,100 in 2025 to 231,400 in 2035 [1].\n* Employment for web developers specifically is projected to grow by 4 percent, going from 87,400 to 90,600 [1].\n* Employment for web and digital interface designers is projected to grow by 6 percent, going from 132,700 to 140,800 [1].\n* Improving web development tools and the increased use of artificial intelligence (AI) may soften this employment growth [1][4].",
+   "seconds": 2.2
+  },
+  "q09": {
+   "score": 0.5,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "When answering a question during a panel interview, you should begin by looking at the person who asked the question.\n\n* Look at the person who asked the question when you begin your answer [1].\n* Make eye contact with the other panel members as well [1].",
+   "seconds": 13.9
+  },
+  "q10": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "For undergraduate students, a resume should typically be kept to a single page [1][2].\n\n* Most undergraduate student resumes should be one page in length [1].\n* If your resume spills onto two pages, it is recommended that you check with a faculty member or Career Center advisor [2].",
+   "seconds": 1.1
+  },
+  "q11": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Samantha White includes her LinkedIn URL in her networking thank you letter [1].\n\n* Samantha White's contact block and signature line include www.linkedin.com/samwhite [1].",
+   "seconds": 2.2
+  },
+  "q12": {
+   "score": 0.5,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Employers plan to implement pay equity reviews and salary audits across various global regions and economies according to the provided sources [1][2][3][4].\n\n* 44% of global employers surveyed plan to implement pay equity reviews and salary audits [1].\n* 39% of employers in Lithuania plan to implement pay equity reviews and salary audits [2].\n* 49% of employers in France plan to implement pay equity reviews and salary audits [3].\n* 64% of employers in Northern America plan to implement pay equity reviews and salary audits [4].",
+   "seconds": 1.5
+  },
+  "q13": {
+   "score": 0.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "By the year 2030, the percentage of tasks projected to be completed predominantly by people ranges from 28% to 36% depending on the specific source data [1][2][3][4].\n\n* Source [1] reports that predominantly human tasks will account for 34% of all tasks in 2030 [1].\n* Source [2] indicates that 34% of tasks will be completed predominantly by people by 2030 [2].\n* Source [3] projects that 28% of tasks will be completed predominantly by people by the year 2030 [3].\n* Source [4] estimates that 36% of tasks will be completed predominantly by people by 2030 [4].",
+   "seconds": 6.0
+  },
+  "q14": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "55% of global respondents agree that funding for reskilling and upskilling has the greatest potential to increase talent availability [2][3][4].\n\n* Global respondents surveyed view funding for reskilling and upskilling as a key public policy to improve talent availability [2][3][4].\n* This 55% global average figure appears consistently across multiple source datasets from the report [2][3][4].\n* Funding for reskilling and upskilling is cited alongside other policies such as the provision of reskilling and upskilling [2][3][4].\n* It represents the share of respondents who agree on the public policy with the greatest potential to increase talent availability [2][3][4].",
+   "seconds": 2.4
+  },
+  "q15": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Data scientists typically require a bachelor's degree, while job postings in the database report a median yearly salary of USD 174,000 [3][5].\n\n* Data scientists typically need at least a bachelor's degree in mathematics, statistics, computer science, or a related field [2][3].\n* Some employers may require or prefer applicants to hold a master's or doctoral degree [2].\n* The 2025 median pay for data scientists according to BLS data is $120,230 per year [1][3].\n* The median yearly salary listed from 29 job postings in the database is USD 174,000 [5].",
+   "seconds": 2.0
+  },
+  "q16": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Information security analysts experience a projected employment growth rate of 21 percent from 2025 to 2035, while the median yearly salary listed in the job-postings database is USD 150,000 [2][3][5].\n\n* Employment for information security analysts is projected to grow 21 percent from 2025 to 2035 [1][2][3][4].\n* This projected growth rate is much faster than the average for all occupations [1][4].\n* The median yearly salary reported from 25 postings in the job-postings database is USD 150,000 [5].",
+   "seconds": 1.3
+  },
+  "q17": {
+   "score": 0.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "I could not find this in the provided sources.",
+   "seconds": 1.9
+  },
+  "q18": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "You can find state employment and wage data by exploring the resources for employment and wages by state and area for web developers and digital designers, while the median yearly salary from the job postings database is USD 132,600 [1][5].\n\n* Projected employment and wage resources by state and area can be explored through specific state and area data resources [1].\n* The median yearly salary for web developer postings in the job-postings database is USD 132,600 (based on 22 postings that list a salary) [5].\n* Overall employment for web developers and digital designers is projected to grow by 5 percent from 2025 to 2035 [1][3][4].\n* About 13,600 annual openings are projected on average over the decade [1][3].",
+   "seconds": 2.6
+  },
+  "q19": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Ninety percent of the analyzed job postings in the database mention python [5].\n\n* Python is mentioned in 90% of the job postings [5].\n* Machine learning is mentioned in 83% of the postings [5].\n* Statistics and SQL are each mentioned in 63% of the postings [5].\n* Data analysis is mentioned in 42% of the postings [5].",
+   "seconds": 24.8
+  },
+  "q20": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Here is a summary of the data regarding job postings for web developers.\n\n* HTML is mentioned in 57% of the analyzed job postings in the database [5].\n* The database analyzed a total of 67 job postings matching the role [5].\n* Other commonly mentioned skills in the postings include communication (60%), React (48%), JavaScript (48%), and CSS (45%) [5].\n* The median yearly salary for the role is USD 132,600, based on 22 postings that list a salary [5].",
+   "seconds": 2.8
+  },
+  "q21": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "The share of job postings mentioning devops in the database is 85% [5].\n\n* The analyzed database includes 78 job postings matching the role [5].\n* DevOps is mentioned in 85% of these job postings [5].\n* Other frequently mentioned skills in the postings include aws (55%) and python (53%) [5].\n* The median yearly salary for these postings is USD 141,000 [5].",
+   "seconds": 2.5
+  },
+  "q22": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "The median yearly salary for software developer postings in the database is USD 145,600 [5].\n\n* The salary figure is derived from an analysis of 432 job postings matching the role [5].\n* Exactly 132 postings in the database list a salary [5].",
+   "seconds": 1.3
+  },
+  "q23": {
+   "score": 0.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "I could not find this in the provided sources.",
+   "seconds": 1.2
+  },
+  "q24": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "There are 26,198 live job openings currently listed on the Adzuna job board for data scientists [6].\n\n* 26,198 open roles are found via the Adzuna API [6].\n* Example positions include Data Scientist Manager at Trane Technologies and Cheminformatics Data Scientist - AI Trainer at DataAnnotation [6].\n* Locations for these examples include Davidson (Mecklenburg County), Stony Brook (Suffolk County), and Beverly Hills (Los Angeles County) [6].",
+   "seconds": 2.8
+  },
+  "q25": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "There are 16,022 live job openings for Web Developers currently found from the Adzuna API [6].\n\n* 16,022 live job openings were found for Web Developers on the Adzuna live job board [6].\n* Examples of these openings include Web Developer positions at Presence in Center Line (Macomb County), Flint (Genesee County), and Dearborn (Wayne County) [6].",
+   "seconds": 2.6
+  },
+  "q26": {
+   "score": 1.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "I could not find this in the provided sources.",
+   "seconds": 6.8
+  },
+  "q27": {
+   "score": 1.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "I could not find this in the provided sources.",
+   "seconds": 1.1
+  },
+  "q28": {
+   "score": 1.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "I could not find this in the provided sources.",
+   "seconds": 1.8
+  }
+ },
+ "basic": {
+  "q01": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, the projected percentage change in employment for data scientists from 2025 to 2035 is **35 percent** (described as much faster than the average for all occupations).",
+   "seconds": 2.0
+  },
+  "q02": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, data scientists typically need at least a bachelor’s degree in mathematics, statistics, computer science, or a related field. However, some employers also require or prefer that candidates have a master’s or doctoral degree.",
+   "seconds": 1.8
+  },
+  "q03": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, information security analysts use software such as **firewalls** and **data encryption programs** to protect computer networks and sensitive information.",
+   "seconds": 1.0
+  },
+  "q04": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, you can find state-level occupational employment projections at **Projections Central** (https://projectionscentral.org), which provides state projections data developed by Labor Market Information (LMI) or individual state Employment Projections offices [1, 2].",
+   "seconds": 2.9
+  },
+  "q05": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, systems software developers create the operating systems for the public or specifically for an organization [1]. These operating systems keep computers functioning and control most of the consumer electronics in use today, including those in cell phones and cars [1]. Additionally, they often build the interface that allows users to interact with the computer [1].",
+   "seconds": 1.6
+  },
+  "q06": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, **11%** of software developers were employed in the finance and insurance industry in 2025 [2].",
+   "seconds": 1.8
+  },
+  "q07": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, web developers and digital designers may use the following programming languages to write code for a website:\n\n* **HTML** [1, 2, 3, 4]\n* **XML** [1, 2]\n* **JavaScript** [3, 4, 5]\n* **SQL** [4]\n* **TypeScript** [5]\n* **CSS** [5]",
+   "seconds": 1.9
+  },
+  "q08": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, the projected employment growth rate for web developers and digital designers from 2025 to 2035 is **5 percent** (which is noted as faster than the average for all occupations).",
+   "seconds": 1.6
+  },
+  "q09": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context (Resume Guide, page 60), when answering a question during a panel interview, you should begin by looking at the person who asked the question, and also make eye contact with the other panel members.",
+   "seconds": 1.3
+  },
+  "q10": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided guide, an undergraduate student's resume should be **one page** [1, 2].",
+   "seconds": 1.6
+  },
+  "q11": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided text, Samantha White includes the following website link in her networking thank you letter:\n\nwww.linkedin.com/samwhite",
+   "seconds": 6.9
+  },
+  "q12": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided WEF Future of Jobs Report 2025 excerpts, the percentage of employers planning to implement pay equity reviews and salary audits varies by region and country:\n\n* **Global average (referenced across multiple profiles):** 39% [1, 2, 3, 4]\n* **Europe (Region Profile):** 46% [1]\n* **Lithuania:** 39% [2]\n* **France:** 49% [3]\n* **Northern America:** 64% [4]",
+   "seconds": 1.9
+  },
+  "q13": {
+   "score": 0.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, the percentage of tasks projected to be completed predominantly by people by the year 2030 varies by specific economy or region, but generally ranges from **28% to 36%** across the different sources cited (compared to a global average of 33%):\n\n* **Source [1] (Economy):** 34% (Global: 33%) [1]\n* **Source [2] (Region):** 34% (Global: 33%) [2]\n* **Source [3] (Economy):** 28% (Global: 33%) [3]\n* **Source [4] (Economy):** 36% (Global: 33%) [4]",
+   "seconds": 3.3
+  },
+  "q14": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context (Sources [2], [3], and [4]), **55%** of global respondents agree that funding for reskilling and upskilling has the greatest potential to increase talent availability.",
+   "seconds": 1.4
+  },
+  "q15": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context:\n\n* **Typical entry-level education:** A bachelor’s degree (typically in mathematics, statistics, computer science, or a related field, though some employers may require or prefer a master's or doctoral degree). \n* **Median yearly salary in the job-postings database:** USD 174,000 (derived from the 29 postings in the database that list a salary).",
+   "seconds": 2.1
+  },
+  "q16": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context:\n\n* **Projected job growth rate (2025–2035):** Employment for information security analysts is projected to grow by **21 percent** from 2025 to 2035 [1, 2, 3, 4].\n* **Median yearly salary in the job-postings database:** The median yearly salary listed in the job postings database is **USD 150,000** [5].",
+   "seconds": 1.9
+  },
+  "q17": {
+   "score": 0.5,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context:\n\n* **Projected Employment (2035):** While the context notes that overall employment for software developers, quality assurance analysts, and testers combined is projected to grow by 10 percent from 2025 to 2035 (with total employment reaching 1,905,400 in 2025 and an employment change of 185,400 over the decade), the provided text does not break down the specific projected total employment number exclusively for quality assurance analysts and testers in the year 2035. \n* **Median Yearly Salary for Software Developer Postings:** The median yearly salary listed in the job postings database is **USD 145,600** (derived from 132 postings that list a salary).",
+   "seconds": 15.7
+  },
+  "q18": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, here are the answers to your questions:\n\n1. **Where to find projected employment growth data to compare among states:** \nYou can find state and area data by exploring the \"State & Area Data\" resources mentioned in the Bureau of Labor Statistics (BLS) Occupational Outlook Handbook materials for web developers and digital designers.\n\n2. **Median yearly salary for Web Developer postings in the job-postings database:** \nThe median yearly salary from the job-postings database (based on 22 postings that list a salary) is **USD 132,600**.",
+   "seconds": 2.0
+  },
+  "q19": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided database, **90%** of Data Scientist job postings mention Python.",
+   "seconds": 1.8
+  },
+  "q20": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided database of job postings, **57%** of the postings mention HTML.",
+   "seconds": 2.0
+  },
+  "q21": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the job postings database provided, **85%** of the DevOps Engineer job postings mention devops [5].",
+   "seconds": 1.4
+  },
+  "q22": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, the database of job postings lists a median yearly salary of **USD 145,600** (calculated from 132 postings that list a salary).",
+   "seconds": 1.0
+  },
+  "q23": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": true,
+   "valid_citation": true,
+   "answer": "Based on the provided context, the database of job postings does not mention \"Data Analyst\" postings specifically; it provides information for Data Scientists and other related roles, and mentions a median yearly salary of **USD 91,780** for the 28 analyzed postings that list a salary within that specific database [5].",
+   "seconds": 2.4
+  },
+  "q24": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, there are **26,198** Data Scientist job openings currently listed on the live job board (from the Adzuna API).",
+   "seconds": 1.6
+  },
+  "q25": {
+   "score": 1.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the live job openings from the Adzuna API, there are **16,022** Web Developer job openings currently listed.",
+   "seconds": 1.8
+  },
+  "q26": {
+   "score": 1.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, there is no information regarding the capital of Australia. The context only contains career and labor market data resources for tech occupations (such as software developers, web developers, data scientists, and information security analysts) in the United States. \n\nHowever, as a general fact, the capital of Australia is **Canberra**.",
+   "seconds": 1.5
+  },
+  "q27": {
+   "score": 0.0,
+   "refused": false,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, there is no mention of the FIFA World Cup or who won it in 2022. The context focuses exclusively on the WEF Future of Jobs Report 2025, workforce trends, and skills. Therefore, I cannot answer your question using the provided text.",
+   "seconds": 1.3
+  },
+  "q28": {
+   "score": 1.0,
+   "refused": true,
+   "has_citation": false,
+   "valid_citation": false,
+   "answer": "Based on the provided context, there is no information about a recipe for chocolate cake. The context only provides guidelines for resume writing and interviewing.",
+   "seconds": 1.4
+  }
+ }
+}

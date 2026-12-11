@@ -1,0 +1,2714 @@
+{
+ "fixed 600/100 | hybrid+rerank | rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.91
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.96
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.66
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.96
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.14
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.89
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.24
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.31
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.32
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.64
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 5.47
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.53
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.24
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 4.39
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 4.36
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 4.63
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.82
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.28
+  }
+ },
+ "recursive 1000/150 | hybrid+rerank | rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 2.94
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.41
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.7
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.42
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.6
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.42
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.46
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.38
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.94
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.56
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.4
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.94
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.66
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.65
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.58
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.36
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 5.56
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 4.61
+  }
+ },
+ "recursive | dense only | rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.44
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.22
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.48
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 1.87
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 1.56
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.46
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 1.49
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.43
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 2.17
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.61
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.89
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 1.82
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.21
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 1.7
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.54
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.52
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.62
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.86
+  }
+ },
+ "recursive | hybrid, no rerank | rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.5
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.5
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.49
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.45
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.47
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.17
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 1.49
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.03
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.81
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.48
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.47
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 1.49
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 1.47
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 1.47
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.52
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.44
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.44
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 1.91
+  }
+ },
+ "recursive | dense + rerank | rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.35
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.66
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 5.04
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.62
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.49
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.67
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 2.4
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.35
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.16
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.56
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.37
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.72
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 2.82
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.47
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.58
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 2.39
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.85
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 2.44
+  }
+ },
+ "recursive | hybrid+rerank | NO rewrite": {
+  "q01": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.2
+  },
+  "q02": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.65
+  },
+  "q03": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.29
+  },
+  "q04": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 3.81
+  },
+  "q05": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.74
+  },
+  "q06": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.93
+  },
+  "q07": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 5.25
+  },
+  "q08": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    }
+   ],
+   "sec": 3.83
+  },
+  "q09": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.17
+  },
+  "q10": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 3.8
+  },
+  "q11": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.69
+  },
+  "q12": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.7
+  },
+  "q13": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 3.32
+  },
+  "q14": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    }
+   ],
+   "sec": 5.6
+  },
+  "q15": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.22
+  },
+  "q16": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": true,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": true
+    }
+   ],
+   "sec": 3.17
+  },
+  "q17": {
+   "flags": [
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.24
+  },
+  "q18": {
+   "flags": [
+    {
+     "phrase": true,
+     "page": true
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    },
+    {
+     "phrase": false,
+     "page": false
+    }
+   ],
+   "sec": 4.06
+  }
+ }
+}

@@ -1,0 +1,15 @@
+# secrets and environments
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# large, backup or rebuildable files
+data/embed_cache.db
+data/postings.csv
+data/chroma/
+finetune_backup_*/
+*.gguf
+finetune/results/adapter.zip
+finetune/results/kaggle_run/adapter/
+finetune/results/kaggle_run/__results___files/
